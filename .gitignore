@@ -1,0 +1,19 @@
+node_modules
+dist
+.env
+.env.local
+.vite
+.xrift
+.DS_Store
+__pycache__
+
+# 手元だけに置く物（検査の画像・前の版の控え・作業の記録）
+output
+_local
+scripts/verify-cdn.mjs
+scripts/before-after.py
+
+# 作り直せる物
+making/scripts/cache
+making/scripts/logs
+making/refs/motion_*.png

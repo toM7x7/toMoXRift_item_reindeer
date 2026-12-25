@@ -1,0 +1,12 @@
+{
+  "source": "gorilla-morph-system",
+  "item": "reindeer",
+  "kitHead": "36cb2b86181158588d0ec2aee014f2d7bf4bd002",
+  "kitModified": true,
+  "syncedAt": "2026-12-19T00:00:28.669Z",
+  "files": {
+    "henshin/reader.ts": "d25cf32243fdc318911c3776f5e0e21cd6a5251541ba51ed3687bef979c02108",
+    "henshin/abilities.ts": "c61b01d039b99e49e5e325f64570692c9c208509699475b1bc81e1166467755b",
+    "canon.ts": "2cae9fe75564d4f538e97bb2673cfe4b5357b7344c20581908d825d0954ba7a2"
+  }
+}

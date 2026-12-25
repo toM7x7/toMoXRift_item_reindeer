@@ -1,0 +1,14 @@
+{
+  "item": {
+    "distDir": "./dist",
+    "buildCommand": "npm run build",
+    "title": "トナカイ",
+    "description": "首輪に鈴をつけた、実物大のトナカイ。クリックするとトナカイになれて、ジャンプやフライで空を駆けます。背中やソリに人を乗せることもでき、ソリは R、赤い鼻は N、元に戻るのは B キー。",
+    "thumbnailPath": "thumbnail.png",
+    "ignore": [
+      "**/*.map",
+      "**/*.d.ts",
+      "**/index.html"
+    ]
+  }
+}
